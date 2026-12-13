@@ -10,7 +10,7 @@ function HeroVisual() {
   const { theme } = useTheme();
 
   return (
-    <div className="relative ml-12">
+    <div className="relative hidden lg:block">
       <img
         src={overlayBlur}
         alt=""

@@ -179,13 +179,13 @@ export const AuthApiProvider = ({ children }) => {
         email: email,
         password: password,
       });
-
+      console.log('step 1 success');
       // Step 2: Immediate Authentication to retrieve JWT
       const loginRes = await axios.post(`${API_BASE}/login/`, {
         email: email,
         password: password,
       });
-
+      console.log('step 2 success');
       const token = loginRes.data.access;
       const refresh = loginRes.data.refresh;
 
@@ -195,18 +195,18 @@ export const AuthApiProvider = ({ children }) => {
 
       // Step 3: Profile Creation with Bearer token
       await createProfileRecord(token, email, name, phone);
-
+      console.log('step 3 success');
       // Step 4: Fetch populated profile and update global state
       const userProfile = await fetchUserProfile(token, email);
       setProfile(userProfile);
       await fetchUserSubscription();
-
+      console.log('step 4 success');
       navigate("/", { replace: true });
       return { success: true };
     } catch (error) {
       return {
         success: false,
-        error: error.response?.data.email || "Registration pipeline failed.",
+        error: error.response?.data.email || "Auth API is not active contact devs to active it.",
       };
     } finally {
       setLoading(false);
