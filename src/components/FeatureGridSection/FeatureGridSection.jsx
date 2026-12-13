@@ -8,7 +8,7 @@ export default function FeatureGridSection() {
 
   return (
     <section
-      className={`p-[24px] lg:p-[64px] flex flex-col items-center gap-[48px] 2xl:px-50
+      className={`p-8 lg:p-16 flex flex-col items-center gap-[48px] 
     ${theme === "dark" ? "bg-dark-theme text-semi-white" : "bg-[#F5F7F9] text-dark-theme"} 
      `}
     >
