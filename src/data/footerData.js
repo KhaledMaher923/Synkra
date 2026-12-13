@@ -8,13 +8,13 @@
 // Top row of the footer. Labels are rendered uppercase by the component, so
 // the casing here is only what shows up in screen-reader output / diffs.
 export const footerLinks = [
-  { id: "privacy", label: "Privacy Policy", href: "/privacy" },
-  { id: "terms", label: "Terms of Service", href: "/terms" },
-  { id: "cookies", label: "Cookie Policy", href: "/cookie-policy" },
-  { id: "help", label: "Help", href: "/help" },
-  { id: "jobs", label: "Jobs", href: "/jobs" },
-  { id: "integrations", label: "App Integrations", href: "/integrations" },
-  { id: "partners", label: "Partner Program", href: "/partners" },
+  { id: "privacy", label: "Privacy Policy", href: "#" },
+  { id: "terms", label: "Terms of Service", href: "#" },
+  { id: "cookies", label: "Cookie Policy", href: "#" },
+  { id: "help", label: "Help", href: "#" },
+  { id: "jobs", label: "Jobs", href: "#" },
+  { id: "integrations", label: "App Integrations", href: "#" },
+  { id: "partners", label: "Partner Program", href: "#" },
   // Not a route: Footer.jsx intercepts this one to reopen the cookie banner.
   // It also makes the count even, so the mobile grid is 4 clean rows of 2.
   { id: "cookie-settings", label: "Cookie Settings", href: "#" },

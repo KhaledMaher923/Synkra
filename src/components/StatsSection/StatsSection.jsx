@@ -13,13 +13,13 @@ export default function StatsSection({ page = "default" }) {
   const { theme } = useTheme();
   return (
     <section
-      className={` p-[24px] relative lg:pt-[40px] lg:pb-[40px] lg:pr-[64px] lg:pl-[64px] 2xl:px-50
+      className={` p-8 relative lg:py-10 lg:px-16 
     ${theme === "dark" ? "bg-dark-theme text-semi-white" : "bg-[#EBF2FD] text-dark-theme"} 
     `}
     >
       {theme == "dark" ? <BlurBG /> : null}
 
-      <div className="pt-[24px] pb-[24px]  flex flex-col items-center gap-[24px]">
+      <div className="py-8  flex flex-col items-center gap-8">
         <StatsSectionHeader info={SSHeaderContent} />
         <div className="grid grid-cols-2  gap-[16px] w-full lg:grid-cols-4  ">
           {SSCardList.map((card) => {
