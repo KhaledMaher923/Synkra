@@ -6,9 +6,9 @@ import {useTheme} from "../../context/ThemeContext.jsx";
 export function FAQSection({title,subtitle,QAList}){
     const {theme} = useTheme();
     return (
-        <section className={`py-16 px-35 flex flex-col items-center gap-12 ${theme==='dark'? 'bg-dark-theme text-semi-white':'bg-light-theme text-dark-theme'} max-lg:py-6 max-lg:px-6`}>
+        <section className={`p-8 flex flex-col items-center gap-12 ${theme==='dark'? 'bg-dark-theme text-semi-white':'bg-light-theme text-dark-theme'} lg:p-16`}>
             <FAQHeader title={title} subtitle={subtitle}/>
-            <ul className='flex flex-col gap-5 w-full max-w-250'>
+            <ul className='flex flex-col gap-5 w-full'>
                 {QAList.map((AQObj)=>{
                     return (
                         <li key={AQObj.id}>
